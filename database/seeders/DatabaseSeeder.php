@@ -81,9 +81,9 @@ class DatabaseSeeder extends Seeder
             ['id' => 1],
             [
                 'logo' => '/logo/logo.jpeg',
-                'phone_number' => '6285156487670',
+                'phone_number' => '+62 889-8998-8760',
                 'email' => 'info@rvtebet.id',
-                'address' => 'Jl. Raya Inpres No. 81 Kramat Jati, Kota Jakarta Timur, DKI Jakarta 13540',
+                'address' => 'Jl. Tebet Barat Dalam Raya IX No.52 Lantai 2, RT.6/RW.4, Tebet Barat, Kecamatan Tebet, Kota Jakarta Selatan',
             ]
         );
 

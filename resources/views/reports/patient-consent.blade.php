@@ -233,7 +233,7 @@
 
     <div class="signature-wrapper">
         <div class="signature-box">
-            <div>Jakarta Timur, {{ $printDate }}</div>
+            <div>Jakarta Selatan, {{ $printDate }}</div>
             <div class="signature-space"></div>
             <div>(Tanda tangan orang tua pasien)</div>
         </div>

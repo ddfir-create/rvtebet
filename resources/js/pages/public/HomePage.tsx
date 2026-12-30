@@ -22,6 +22,7 @@ import {
     Users,
 } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
+import { ClinicMap } from '../../components/ClinicMap';
 
 interface ServiceItem {
     id: string;
@@ -425,6 +426,23 @@ export function HomePage() {
                         <ArrowRight className="h-4 w-4" />
                     </Link>
                 </div>
+            </section>
+
+            {/* Clinic Map & Directions */}
+            <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-14">
+                <div className="mb-6">
+                    <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">Lokasi & Rute Klinik</h2>
+                    <p className="text-slate-600 text-sm mt-1">
+                        Gunakan Google Maps di bawah ini untuk mendapatkan rute langsung menuju Rumah Vaksinasi Tebet.
+                    </p>
+                </div>
+                <ClinicMap
+                    address={
+                        siteInfo?.profile?.address ||
+                        'Jl. Tebet Barat Dalam Raya IX No.52 Lantai 2, RT.6/RW.4, Tebet Barat, Kecamatan Tebet, Kota Jakarta Selatan'
+                    }
+                    heightClass="h-80 sm:h-96"
+                />
             </section>
         </div>
     );

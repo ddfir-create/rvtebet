@@ -3,6 +3,7 @@ import { Mail, MapPin, Phone, Send } from 'lucide-react';
 import { toast } from 'sonner';
 import { api } from '../../lib/api';
 import { useAuth } from '../../context/AuthContext';
+import { ClinicMap, CLINIC_MAPS_DIRECTIONS_URL } from '../../components/ClinicMap';
 
 export function ContactPage() {
     const { siteInfo } = useAuth();
@@ -39,6 +40,14 @@ export function ContactPage() {
                         <div>
                             <h3 className="font-bold text-slate-900 text-sm">Alamat Klinik</h3>
                             <p className="text-sm text-slate-600 mt-1">{siteInfo?.profile?.address || '-'}</p>
+                            <a
+                                href={CLINIC_MAPS_DIRECTIONS_URL}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-block text-xs font-semibold text-teal-600 hover:text-teal-700 mt-2"
+                            >
+                                Petunjuk Arah (Google Maps) →
+                            </a>
                         </div>
                     </div>
                     <div className="bg-white rounded-2xl border border-slate-200 p-5 flex items-start gap-3">
@@ -120,6 +129,13 @@ export function ContactPage() {
                         {submitting ? 'Mengirim...' : 'Kirim Pesan'}
                     </button>
                 </form>
+            </div>
+
+            <div className="mt-8">
+                <ClinicMap
+                    address={siteInfo?.profile?.address}
+                    heightClass="h-80 sm:h-96"
+                />
             </div>
         </div>
     );

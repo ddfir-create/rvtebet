@@ -1,6 +1,7 @@
 import React from 'react';
 import { HeartPulse, ShieldCheck, Stethoscope, Users } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
+import { CLINIC_MAPS_DIRECTIONS_URL } from '../../components/ClinicMap';
 
 export function ProfilePage() {
     const { siteInfo } = useAuth();
@@ -52,8 +53,18 @@ export function ProfilePage() {
                 </div>
 
                 {siteInfo?.profile && (
-                    <div className="mt-8 pt-6 border-t border-slate-200 text-sm text-slate-600">
-                        <strong>Alamat:</strong> {siteInfo.profile.address}
+                    <div className="mt-8 pt-6 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-sm text-slate-600">
+                        <div>
+                            <strong>Alamat:</strong> {siteInfo.profile.address}
+                        </div>
+                        <a
+                            href={CLINIC_MAPS_DIRECTIONS_URL}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 text-teal-600 font-semibold hover:text-teal-700 shrink-0"
+                        >
+                            Buka Rute di Google Maps →
+                        </a>
                     </div>
                 )}
             </div>

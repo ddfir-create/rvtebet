@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { toast } from 'sonner';
 import { useAuth } from '../context/AuthContext';
+import { CLINIC_MAPS_DIRECTIONS_URL } from './ClinicMap';
 
 export function PublicLayout({ children }: { children: React.ReactNode }) {
     const { user, siteInfo, isAdmin, logout } = useAuth();
@@ -219,11 +220,19 @@ export function PublicLayout({ children }: { children: React.ReactNode }) {
                         <ul className="space-y-2 text-sm text-slate-400">
                             <li className="flex items-start gap-2">
                                 <MapPin className="h-4 w-4 text-teal-400 shrink-0 mt-0.5" />
-                                <span>{siteInfo?.profile?.address || 'Jakarta Timur, DKI Jakarta'}</span>
+                                <a
+                                    href={CLINIC_MAPS_DIRECTIONS_URL}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="hover:text-teal-400 transition"
+                                    title="Buka rute di Google Maps"
+                                >
+                                    {siteInfo?.profile?.address || 'Jl. Tebet Barat Dalam Raya IX No.52 Lantai 2, RT.6/RW.4, Tebet Barat, Kecamatan Tebet, Kota Jakarta Selatan'}
+                                </a>
                             </li>
                             <li className="flex items-center gap-2">
                                 <Phone className="h-4 w-4 text-teal-400 shrink-0" />
-                                <span>{siteInfo?.profile?.phone_number || '-'}</span>
+                                <span>{siteInfo?.profile?.phone_number || '+62 889-8998-8760'}</span>
                             </li>
                             <li className="flex items-center gap-2">
                                 <Mail className="h-4 w-4 text-teal-400 shrink-0" />

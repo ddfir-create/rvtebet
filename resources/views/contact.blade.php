@@ -81,7 +81,7 @@
                 <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
                     <div class="h-100" style="min-height: 400px;">
                         <iframe class="rounded w-100 h-100"
-                            src="https://maps.google.com/maps?q=Rumah+vaksinasi+636+5th+Ave%2C+New+YoJln.+Raya+Inpres+No.+81+Kramat+jati%2C+++++++++++++++++++++++++++++++++Kota+Jakarta+Timur%2C+DKI+Jakarta+1354rk&t=k&z=13&ie=UTF8&iwloc=&output=embed"
+                            src="https://maps.google.com/maps?q=Gokskin+Fried+Chicken+%26+Coffee+Tebet,+Jl.+Tebet+Barat+Dalam+Raya+IX+No.52,+Tebet+Barat,+Jakarta+Selatan&z=19&output=embed"
                             frameborder="0" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
                     </div>
                 </div>
